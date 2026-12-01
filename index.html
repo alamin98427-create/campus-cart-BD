@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampusCart BD | Online Store</title>
+
+<style>
+* { box-sizing: border-box; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f8fc;
+  color: #243447;
+}
+
+header {
+  background: #102d46;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h2 { margin: 0; }
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 14px;
+}
+
+.hero {
+  background: #dcecf7;
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.hero h1 { font-size: 38px; color: #102d46; }
+.hero p { font-size: 18px; }
+
+.btn {
+  display: inline-block;
+  background: #13875d;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+section {
+  padding: 45px 8%;
+  text-align: center;
+}
+
+h2 { color: #102d46; }
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 20px;
+}
+
+.product {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+.product .emoji { font-size: 48px; }
+.price { color: #13875d; font-weight: bold; }
+
+.info {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin: 15px 0;
+  text-align: left;
+}
+
+form {
+  max-width: 550px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+footer {
+  background: #102d46;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>CampusCart BD</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#business">Our Goals</a>
+    <a href="#order">Order Now</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Welcome to CampusCart BD!</h1>
+  <p>Everything Students Need, Just One Click Away.</p>
+  <p>Quality products at affordable prices.</p>
+  <a class="btn" href="#products">Shop Now</a>
+</div>
+
+<section id="about">
+  <h2>About Our Business</h2>
+  <p>
+    CampusCart BD is an online shopping business
+    designed especially for college and university
+    students. We provide stationery, bags, accessories
+    and other essential products at affordable prices.
+  </p>
+</section>
+
+<section id="products">
+  <h2>Our Products</h2>
+  <div class="products">
+
+    <div class="product">
+      <div class="emoji">📚</div>
+      <h3>Notebook Set</h3>
+      <p class="price">৳250</p>
+    </div>
+
+    <div class="product">
+      <div class="emoji">🎒</div>
+      <h3>Student Bag</h3>
+      <p class="price">৳850</p>
+    </div>
+
+    <div class="product">
+      <div class="emoji">🥤</div>
+      <h3>Water Bottle</h3>
+      <p class="price">৳350</p>
+    </div>
+
+    <div class="product">
+      <div class="emoji">🎧</div>
+      <h3>Headphones</h3>
+      <p class="price">৳950</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="business">
+  <h2>Our Vision</h2>
+  <div class="info">
+    To become one of the most trusted online
+    shopping platforms for students in Bangladesh.
+  </div>
+
+  <h2>Our Mission</h2>
+  <div class="info">
+    <ul>
+      <li>Provide quality products at affordable prices.</li>
+      <li>Make shopping easy and convenient.</li>
+      <li>Ensure fast and reliable delivery.</li>
+      <li>Provide excellent customer service.</li>
+    </ul>
+  </div>
+
+  <h2>Our Core Values</h2>
+  <div class="info">
+    <ul>
+      <li>Quality</li>
+      <li>Honesty</li>
+      <li>Customer Satisfaction</li>
+      <li>Innovation</li>
+      <li>Responsibility</li>
+    </ul>
+  </div>
+
+  <h2>Our Objectives</h2>
+  <div class="info">
+    <ul>
+      <li>Increase customer satisfaction.</li>
+      <li>Build a strong online shopping platform.</li>
+      <li>Offer affordable products.</li>
+      <li>Increase sales and profitability.</li>
+      <li>Expand across Bangladesh.</li>
+    </ul>
+  </div>
+
+  <h2>Our Business Strategies</h2>
+  <div class="info">
+    <ul>
+      <li>Digital marketing through social media.</li>
+      <li>Competitive product pricing.</li>
+      <li>Quality product selection.</li>
+      <li>Fast customer support.</li>
+      <li>Convenient home delivery.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="order">
+  <h2>Place Your Order</h2>
+  <p>Fill out the form to order your favourite product.</p>
+
+  <form onsubmit="placeOrder(event)">
+    <label>Customer Name</label>
+    <input type="text" id="name" required>
+
+    <label>Phone Number</label>
+    <input type="tel" id="phone" required>
+
+    <label>Select Product</label>
+    <select id="product" required>
+      <option value="">Choose a product</option>
+      <option>Notebook Set - ৳250</option>
+      <option>Student Bag - ৳850</option>
+      <option>Water Bottle - ৳350</option>
+      <option>Headphones - ৳950</option>
+    </select>
+
+    <label>Quantity</label>
+    <input type="number" id="quantity" min="1" value="1" required>
+
+    <label>Delivery Address</label>
+    <textarea id="address" rows="3" required></textarea>
+
+    <button type="submit" class="btn">
+      Submit Order
+    </button>
+  </form>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Business Name: CampusCart BD</p>
+  <p>Email: campuscartbd@gmail.com</p>
+  <p>Location: Barishal, Bangladesh</p>
+  <p>Facebook: CampusCart BD</p>
+</section>
+
+<footer>
+  <p>© 2026 CampusCart BD. All Rights Reserved.</p>
+  <p>Shop Smarter, Study Better!</p>
+</footer>
+
+<script>
+function placeOrder(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const phone = document.getElementById("phone").value;
+  const product = document.getElementById("product").value;
+  const quantity = document.getElementById("quantity").value;
+  const address = document.getElementById("address").value;
+
+  const message =
+    "New CampusCart BD Order%0A" +
+    "Name: " + encodeURIComponent(name) + "%0A" +
+    "Phone: " + encodeURIComponent(phone) + "%0A" +
+    "Product: " + encodeURIComponent(product) + "%0A" +
+    "Quantity: " + quantity + "%0A" +
+    "Address: " + encodeURIComponent(address);
+
+  // Replace with your WhatsApp number:
+  const whatsappNumber = "8801XXXXXXXXX";
+
+  window.open(
+    "https://wa.me/" + whatsappNumber + "?text=" + message,
+    "_blank"
+  );
+}
+</script>
+
+</body>
+</html>
